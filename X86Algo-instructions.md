@@ -1,6 +1,4 @@
-# X86Algo instructions
-
-## General knowledge
+#  General knowledge
 
 An instruction lies on 7 numbers :  
 1. the instruction number
@@ -20,34 +18,34 @@ The arg deepness corresponds to c++ dereferencing :
 * etc.
 
 
-## All instructions
+# All instructions
 
-### MOV
+## MOV
 
 Move :  
 data at arg 1 = arg 2 and if arg 2 has deepness>0, data where arg 2 points to becomes 0
 
-### CPY
+## CPY
 
 Copy :  
 data at arg 1 = arg 2
 
-### INC
+## INC
 
 Increment :  
 increment data at arg 1
 
-### DEC
+## DEC
 
 Decrement :  
 decrement data at arg 1
 
-### JRA
+## JRA
 
 Jump relative add :  
 instr ptr += arg 1
 
-### JRG
+## JRG
 
 Jump relative if greater :  
 instr ptr += arg 1 if arg2>arg3
