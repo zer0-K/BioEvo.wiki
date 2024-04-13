@@ -22,6 +22,16 @@ The arg deepness corresponds to c++ dereferencing :
 
 ## All instructions
 
+### MOV
+
+Move :  
+data at arg 1 = arg 2 and if arg 2 has deepness>0, data where arg 2 points to becomes 0
+
+### CPY
+
+Copy :  
+data at arg 1 = arg 2
+
 ### JRA
 
 Jump relative add :  
