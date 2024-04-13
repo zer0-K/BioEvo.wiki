@@ -22,6 +22,11 @@ The arg deepness corresponds to c++ dereferencing :
 
 ## All instructions
 
+### JRA
+
+Jump relative add :  
+instr ptr += arg 1
+
 ### JRG
 
 Jump relative if greater :  
