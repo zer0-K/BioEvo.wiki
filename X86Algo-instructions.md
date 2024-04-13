@@ -32,6 +32,16 @@ data at arg 1 = arg 2 and if arg 2 has deepness>0, data where arg 2 points to be
 Copy :  
 data at arg 1 = arg 2
 
+### INC
+
+Increment :  
+increment data at arg 1
+
+### DEC
+
+Decrement :  
+decrement data at arg 1
+
 ### JRA
 
 Jump relative add :  
