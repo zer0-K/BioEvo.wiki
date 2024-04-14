@@ -48,6 +48,7 @@ f(x) = 1 if x>=c, 0 if w<c
 ## Progtein description
 
 We describe here the genetic structure and the local teleonomy of the Heaviside progtein.
+Here, we suppose x is in input[2], and f(x) is output[0].
 
 ### Genetic structure
 
