@@ -9,7 +9,8 @@ From DNA we can extract a gene without its metadata : this is mRNA (messenger RN
 From mRNA, we can build a progtein, the atomic teleonomical structure.  
 And thanks to progteins we can make more complex organs or cognitive programs.  
 
-So there are mainly two steps:  
+
+So there are mainly two steps: 
 1. DNA -> mRNA : transformation thanks to the RNAP (RNA polymerase)
 2. mRNA -> progtein : transformation thanks to the ribosome  
 
