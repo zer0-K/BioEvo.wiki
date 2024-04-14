@@ -53,6 +53,8 @@ Here, we suppose x is in input[2], and f(x) is output[0].
 
 ### Teleonomical structure
 
+c corresponds to 'genetic var 1' below.   
+  
 1. get input 2 in local var 1
 2. if-else clause  
     * condition : local var 1 > genetic var 1
@@ -96,7 +98,7 @@ Let us describe the code above as pseudo-code :
 
 ## mRNA transcription
 
-We describe here the teleonomy of the genetic structure of the Heaviside mRNA, and how the mRNA is transcribed into the Heaviside progtein described above.  
+We describe here the teleonomical structure and the genetic structure of the Heaviside mRNA, and how the mRNA is transcribed into the Heaviside progtein described above.  
 
 ### Teleonomical structure
 
