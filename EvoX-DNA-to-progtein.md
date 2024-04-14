@@ -56,15 +56,15 @@ Nb : stars '*' correspond to dereferencing : 100 is 100, *100 is data at address
 1. CPYIN *2 into *100
 2. JRG 6 if *100 > threshold
 3. ('else' branch)
-    a. CPY 0 into *101
-    b. JRA 2
+    i. CPY 0 into *101
+    ii. JRA 2
 4. ('if' branch)
-    a. CPY 1 into *101
+    i. CPY 1 into *101
 5. SETOS 1
 6. CPYOUT *101 into *0
 7. (return)
-    a. INC *99
-    b. MOV *101 into **99
+    i. INC *99
+    ii. MOV *101 into **99
 8. JMP **0  
 
 ### Teleonomical structure
