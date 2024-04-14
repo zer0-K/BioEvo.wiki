@@ -1,6 +1,6 @@
 # Overview
 
-This project explores a new paths of a branch of machine learning : evolutionary computation (https://en.wikipedia.org/wiki/Evolutionary_computation).
+This project explores new paths of a branch of machine learning : evolutionary computation (https://en.wikipedia.org/wiki/Evolutionary_computation).
 Mainly, this project focuses two models :  
 * EvoX, that uses the analogy "DNA = code".
 * Code Eaters, which are blocks of code that eat other blocks of code  
