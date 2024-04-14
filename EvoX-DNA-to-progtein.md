@@ -27,9 +27,9 @@ Note : GWC encoding allow randomness to occur when transcribing DNA into mRNA ; 
 
 mRNA built by the RNAP is then processed by the ribosome so that it is translated into a non-information carrier unit (i.e. really specialized and teleonomical) - the progtein.  
 
-The ribosome gathers several amino-acids encoded by the mRNA and provided by the the tRNA (transfer RNA) to build the wanted progtein.
+The ribosome gathers several amino-acids encoded by the mRNA and provided by the the tRNA (transfer RNA) to build the wanted progtein.  
 
-We can see mRNA transcription as class instantiation : mRNA encodes a class C, and transcription builds an object c. There is no notable randomness during this process.
+We can see mRNA transcription as class instantiation : mRNA encodes a class C, and transcription builds an object c. There is no notable randomness during this process.  
 
 ## progteins
 
@@ -38,21 +38,21 @@ A progtein is a atomic teleonomical structure :
 * teleonomical : because a progtein is an adaptation
 * structure : because it is not an abstract object (information carrier), it is a concrete adaptation  
 
-A progtein can be used to create 
+A progtein can be used to create more complex structures.
 
 # Heaviside progtein example
 
-The Heaviside we are coding here is the following function : 
+The Heaviside we are coding here is the following function :  
 f(x) = 1 if x>=c, 0 if w<c
 
 ## Progtein description
 
-We describe here the genetic structure and the local teleonomy of the Heaviside progtein.
+We describe here the genetic structure and the local teleonomy of the Heaviside progtein.  
 Here, we suppose x is in input[2], and f(x) is output[0].
 
 ### Genetic structure
 
-Nb : stars '*' correspond to dereferencing : 100 is 100, *100 is data at address 100, **100 is data at address *100,... 
+Nb : stars '*' correspond to dereferencing : 100 is 100, *100 is data at address 100, **100 is data at address *100,...  
 
 1. CPYIN *2 into *100
 2. JRG 6 if *100 > threshold
