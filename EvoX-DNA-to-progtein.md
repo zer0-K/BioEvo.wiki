@@ -38,7 +38,8 @@ A progtein is a atomic teleonomical structure :
 * teleonomical : because a progtein is an adaptation
 * structure : because it is not an abstract object (information carrier), it is a concrete adaptation  
 
-A progtein can be used to create more complex structures.
+A progtein can be used to create more complex structures.  
+Since progteins are canonical structures they can use local variables with no worry.
 
 # Heaviside progtein example
 
@@ -47,8 +48,19 @@ f(x) = 1 if x>=c, 0 if w<c
 
 ## Progtein description
 
-We describe here the genetic structure and the local teleonomy of the Heaviside progtein.  
-Here, we suppose x is in input[2], and f(x) is output[0].
+We describe here the local teleonomy  and the genetic structure of the Heaviside progtein.  
+Here, we suppose x is in input[2], and f(x) is output[0].  
+
+### Teleonomical structure
+
+1. get input 2 in local var 1
+2. if-else clause  
+    * condition : local var 1 > genetic var 1
+    * if true : local var 2 <- 1
+    * else : local var 2 <- 0
+5. set output size to 1
+6. copy local var 2 to output 0
+7. return local var 2  
 
 ### Genetic structure
 
@@ -68,9 +80,7 @@ Nb : stars '*' correspond to dereferencing : 100 is 100, *100 is data at address
     * MOV *101 into **99
 8. JMP **0  
 
-### Teleonomical structure
-
-Description : 
+Let us describe the code above as pseudo-code :  
 1. copy input[2] in local var 1 (data[100])
 2. go to 'if' branch if statement 'local var 1 > threshold' holds
 3. 'else' branch  
@@ -84,18 +94,29 @@ Description :
     * move local var 2 into top of stack
 8. exit function
 
-
 ## mRNA transcription
 
+We describe here the teleonomy of the genetic structure of the Heaviside mRNA, and how the mRNA is transcribed into the Heaviside progtein described above.  
+
+### Teleonomical structure
+
+0. create local variables
 1. get input 2 in local var 1
 2. if-else clause  
-    * condition : local var 1 > threshold
-    * jump to 'if' statement
-3. if branch : local var 2 <- 1
-4. else branch : local var 2 <- 0
+    * condition : local var 1 > genetic var 1
+    * if branch : local var 2 <- 1
+    * else branch : local var 2 <- 0
 5. set output size to 1
 6. copy local var 2 to output 0
-7. return local var 2
+7. return local var 2  
+
+
+### Genetic structure
+
+TODO
+
+### transcription
+
 
 
 ## DNA transcription
