@@ -55,16 +55,16 @@ Nb : stars '*' correspond to dereferencing : 100 is 100, *100 is data at address
 
 1. CPYIN *2 into *100
 2. JRG 6 if *100 > threshold
-3. ('else' branch)
-    i. CPY 0 into *101
-    ii. JRA 2
-4. ('if' branch)
-    i. CPY 1 into *101
+3. ('else' branch)  
+    * CPY 0 into *101
+    * JRA 2
+4. ('if' branch)  
+    * CPY 1 into *101
 5. SETOS 1
 6. CPYOUT *101 into *0
-7. (return)
-    i. INC *99
-    ii. MOV *101 into **99
+7. (return)  
+    * INC *99
+    * MOV *101 into **99
 8. JMP **0  
 
 ### Teleonomical structure
@@ -72,24 +72,24 @@ Nb : stars '*' correspond to dereferencing : 100 is 100, *100 is data at address
 Description : 
 1. copy input[2] in local var 1 (data[100])
 2. go to 'if' branch if statement 'local var 1 > threshold' holds
-3. 'else' branch
-    a. local var 2 = 0 (data[101] = 0)
-    b. go to after 'if' branch
+3. 'else' branch  
+    * local var 2 = 0 (data[101] = 0)
+    * go to after 'if' branch
 4. 'if' branch : local var 2 = 1
 5. output size = 1
 6. copy local var 2 into out[0]
-7. return
-    a. increment stack size
-    b. move local var 2 into top of stack
+7. return  
+    * increment stack size
+    * move local var 2 into top of stack
 8. exit function
 
 
 ## mRNA transcription
 
 1. get input 2 in local var 1
-2. if-else clause
-    a. condition : local var 1 > threshold
-    b. jump to 'if' statement
+2. if-else clause  
+    * condition : local var 1 > threshold
+    * jump to 'if' statement
 3. if branch : local var 2 <- 1
 4. else branch : local var 2 <- 0
 5. set output size to 1
