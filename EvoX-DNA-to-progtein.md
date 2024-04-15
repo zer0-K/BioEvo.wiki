@@ -103,14 +103,14 @@ We describe here the teleonomical structure and the genetic structure of the Hea
 ### Teleonomical structure
 
 0. create local variables
-1. get input 2 in local var 1
+1. get input in local var
 2. if-else clause  
-    * condition : local var 1 > genetic var 1
-    * if branch : local var 2 <- 1
-    * else branch : local var 2 <- 0
-5. set output size to 1
-6. copy local var 2 to output 0
-7. return local var 2  
+    * if var x > var y
+    * local var <- cst
+    * local var <- cst
+5. set output size
+6. copy local var to output
+7. return local var 
 
 
 ### Genetic structure
