@@ -79,7 +79,7 @@ arg0 is the address of the local heap. for example if arg0=1000 we will set data
 New local variable.  
 Teleonomical ID : 10100
 Format : NLV arg0  
-arg0 is the value of the new variable
+arg0 is the position of the new local variable, usually : 100, 101,...
 
 ### GILV
 
