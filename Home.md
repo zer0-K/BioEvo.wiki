@@ -15,7 +15,7 @@ The main evolutionary concepts that are not in the scope for the moment are :
 # EvoX
 
 This model is like a small computer : it has its memory, its assembly language and its way of executing programs.
-Unlike usual computers, evox algos don't have a processor, nor RAM and registers. They are Turing machines with an assembly language. Their memory is split into standard memory and code memory for ease but it is equivalent as with a unique memory.  
+Unlike usual computers, evox algos don't have a processor, nor RAM and registers,... They are Turing machines with an assembly language. Their memory is split into standard memory and code memory for ease but it is equivalent as with a unique memory.  
 
 What is useful with these algos is that we have full control on them, and their assembly language is built to be understandable for a low-level language. We can write some rubbish programs that don't make the computer crash.
 This setup is perfectly suited for evolutionary computing, we can evolve programs on evox algos freely. Actually, not only we can evolve programs on them, but we want to evolve the algo itself, seen as an individual with its own genome.
