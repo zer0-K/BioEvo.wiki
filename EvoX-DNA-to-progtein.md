@@ -27,9 +27,25 @@ Note : GWC encoding allow randomness to occur when transcribing DNA into mRNA ; 
 
 mRNA built by the RNAP is then processed by the ribosome so that it is translated into a non-information carrier unit (i.e. really specialized and teleonomical) - the progtein.  
 
-The ribosome gathers several amino-acids encoded by the mRNA and provided by the the tRNA (transfer RNA) to build the wanted progtein.  
+Here are the details of the RNA transcription :  
+Like in biology, the mRNA is hanging around and the ribosome is plugged around it at a certain place, and the protein is built over the transcription. More precisely, we have the following data at the top of the data stack :  
+... , mRNA end , ribosome ptr , a1 , ... , an , progtein end , b1 , ... , bk  
 
-We can see mRNA transcription as class instantiation : mRNA encodes a class C, and transcription builds an object c. There is no notable randomness during this process.  
+Where :  
+- the data stack points at the 'mRNA end' part
+- mRNA end is the address of an
+- the ribosome ptr is the address of the mRNA where the ribosome acts
+- a1,..., an is the mRNA sequence
+- the progtein end is the address of bk
+- b1,..., bk is the progtein currently being built  
+
+What happens during the transcription :  
+- the RNAi (the RNA interpretor) finds the right tRNA corresponding to the instruction encoded by ai, the nucleotide/codon at the ribosome ptr
+- we apply the tRNA, that will parse the mRNA. This step has two consequences : first, it will move the ribosome ptr, and second it will add some teleonomical code (i.e. 'amino-acid', code with concrete purpose) of the progtein (i.e. appending some new b's at the end of the data stack, and increasing the progtein ptr)
+- the ribosome ptr is now pointing at an instruction again, we can repeat the process untill we reach the mRNA end
+
+
+There is no notable randomness during this process.  
 
 ## progteins
 
