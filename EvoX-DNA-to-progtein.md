@@ -59,7 +59,7 @@ Since progteins are canonical structures they can use local variables with no wo
 
 # Heaviside progtein example
 
-The Heaviside we are coding here is the following function :  
+The Heaviside function we are coding here is the following function :  
 f(x) = 1 if x>=c, 0 if w<c
 
 ## Progtein description
