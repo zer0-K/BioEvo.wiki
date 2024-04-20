@@ -49,7 +49,7 @@ There is no notable randomness during this process.
 
 ## progteins
 
-A progtein is a atomic teleonomical structure : 
+A progtein is an atomic teleonomical structure : 
 * atomic : because it is not built from other progteins
 * teleonomical : because a progtein is an adaptation
 * structure : because it is not an abstract object (information carrier), it is a concrete adaptation  
