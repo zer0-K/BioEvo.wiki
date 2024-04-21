@@ -29,12 +29,13 @@ mRNA built by the RNAP is then processed by the ribosome so that it is translate
 
 Here are the details of the RNA transcription :  
 Like in biology, the mRNA is hanging around and the ribosome is plugged around it at a certain place, and the protein is built over the transcription. More precisely, we have the following data at the top of the data stack :  
-... , mRNA end , ribosome ptr , a1 , ... , an , progtein end , b1 , ... , bk  
+... , mRNA end , ribosome ptr, tRNA ID , a1 , ... , an , progtein end , b1 , ... , bk  
 
 Where :  
 - the data stack points at the 'mRNA end' part
 - mRNA end is the address of an
 - the ribosome ptr is the address of the mRNA where the ribosome acts
+- the tRNA ID is the teleonomical ID of the tRNA corresponding to the instruction at the ribosome ptr
 - a1,..., an is the mRNA sequence
 - the progtein end is the address of bk
 - b1,..., bk is the progtein currently being built  
