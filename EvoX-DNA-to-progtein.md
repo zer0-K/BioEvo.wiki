@@ -138,3 +138,8 @@ TODO
 
 
 ## DNA transcription
+
+DNA is located between the markers with teleonomical ID -1.
+A gene is located between the start ID -51451 and the end ID -77142 : intragenic DNA. Between a stop ID and the start ID of another gene is the metagenetic DNA : intergenic DNA. Intragenomic DNA codes for progteins, and can have exons and introns (for genetic redundancy for example), while intergenomic DNA is used for controlled mutations.  
+
+When transcription is requested, the RNAP will find the start ID followed by the wanted teleonomical ID, and will extract the sequence for transcription.
