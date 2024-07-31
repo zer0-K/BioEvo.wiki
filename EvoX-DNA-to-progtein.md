@@ -4,7 +4,7 @@ Note : all the terms here comes from biology, except (details later in the page)
 * progtein : mix between protein and program, this is the minimal structure with semantics/purpose
 * general Watson-Crick encoding (GWC-enc) : a DNA encoding useful for redundancy and mutations
 
-DNA contains all the genes, with meta data on the genes, such as how to mutate codons when replicating.  
+DNA contains all the genes, with meta data, such as how to mutate codons when replicating.  
 From DNA we can extract a gene without its metadata : this is mRNA (messenger RNA).  
 From mRNA, we can build a progtein, the atomic teleonomical structure.  
 And thanks to progteins we can make more complex organs or cognitive programs.  
